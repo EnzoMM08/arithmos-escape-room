@@ -1,0 +1,615 @@
+{
+  "fase_1": [
+    {
+      "id": "f1_01",
+      "topico": "Princípio Fundamental da Contagem",
+      "narrativa": "Você desperta na primeira câmara da Masmorra de Arithmos. Diante de você há um portão de ferro com 3 anéis giratórios.",
+      "enunciado": "O primeiro anel possui 4 símbolos diferentes, o segundo possui 3 símbolos e o terceiro possui 5 símbolos. De quantas maneiras distintas é possível alinhar um símbolo de cada anel para testar uma combinação?",
+      "alternativas": ["12", "45", "60", "120"],
+      "correta": 2,
+      "resolucao": "Pelo Princípio Fundamental da Contagem (PFC), multiplicamos as opções de cada anel: 4 × 3 × 5 = 60 maneiras distintas."
+    },
+    {
+      "id": "f1_02",
+      "topico": "Princípio Fundamental da Contagem",
+      "narrativa": "Antes de avançar pelo corredor escuro, você encontra um baú de suprimentos com equipamentos básicos de aventureiro.",
+      "enunciado": "No baú há 3 espadas diferentes, 2 escudos distintos e 4 poções de tipos variados. Se você só pode carregar 1 espada, 1 escudo e 1 poção, de quantos modos diferentes pode montar seu kit?",
+      "alternativas": ["24", "9", "18", "36"],
+      "correta": 0,
+      "resolucao": "Pelo Princípio Fundamental da Contagem, multiplicamos as possibilidades de escolha de cada item: 3 × 2 × 4 = 24 modos."
+    },
+    {
+      "id": "f1_03",
+      "topico": "Princípio Fundamental da Contagem",
+      "narrativa": "Um mapa gravado na parede mostra os caminhos subterrâneos entre a Sala Inicial, o Salão dos Ecos e a Ponte de Pedra.",
+      "enunciado": "Existem 4 túneis ligando a Sala Inicial ao Salão dos Ecos, e 3 passarelas ligando o Salão dos Ecos à Ponte de Pedra. De quantas maneiras diferentes você pode ir da Sala Inicial até a Ponte de Pedra passando pelo Salão dos Ecos?",
+      "alternativas": ["7", "12", "16", "24"],
+      "correta": 1,
+      "resolucao": "Para cada um dos 4 túneis escolhidos na primeira etapa, há 3 opções de passarela na segunda. Pelo PFC: 4 × 3 = 12 trajetos."
+    },
+    {
+      "id": "f1_04",
+      "topico": "Princípio Fundamental da Contagem",
+      "narrativa": "Uma estátua de gárgula segura uma placa metálica onde deve ser digitado um código numérico de 3 algarismos.",
+      "enunciado": "Quantos códigos numéricos de 3 algarismos podem ser formados utilizando apenas os dígitos 1, 2, 3, 4 e 5, sendo permitida a repetição de dígitos?",
+      "alternativas": ["15", "60", "125", "243"],
+      "correta": 2,
+      "resolucao": "Como a repetição é permitida, temos 5 opções para cada uma das 3 posições do código: 5 × 5 × 5 = 125 códigos."
+    },
+    {
+      "id": "f1_05",
+      "topico": "Princípio Fundamental da Contagem",
+      "narrativa": "Para atravessar um fosso com espinhos, você precisa acionar uma sequência de alavancas coloridas nas paredes.",
+      "enunciado": "Na parede esquerda há 5 alavancas e na parede direita há 6 alavancas. Você deve puxar exatamente uma alavanca da esquerda e uma da direita. Quantas sequências diferentes podem ser feitas?",
+      "alternativas": ["11", "25", "30", "36"],
+      "correta": 2,
+      "resolucao": "Pelo PFC, basta multiplicar as 5 opções da parede esquerda pelas 6 opções da parede direita: 5 × 6 = 30 sequências."
+    },
+    {
+      "id": "f1_06",
+      "topico": "Princípio Fundamental da Contagem",
+      "narrativa": "Um altar alquímico exige que você misture duas essências mágicas em um caldeirão para abrir a passagem secreta.",
+      "enunciado": "Sobre a mesa existem 6 frascos de essência ígnea e 4 frascos de essência glacial. Escolhendo 1 frasco de cada tipo, quantas misturas diferentes podem ser preparadas?",
+      "alternativas": ["10", "20", "24", "48"],
+      "correta": 2,
+      "resolucao": "Aplicando o Princípio Fundamental da Contagem: 6 opções de essência ígnea × 4 opções de essência glacial = 24 misturas."
+    },
+    {
+      "id": "f1_07",
+      "topico": "Princípio Fundamental da Contagem",
+      "narrativa": "O guardião espectral da primeira porta faz uma charada sobre moedas encantadas para liberar a passagem.",
+      "enunciado": "Ao lançar 4 moedas mágicas distintas simultaneamente, quantos resultados diferentes (sequências de cara ou coroa) podem ocorrer?",
+      "alternativas": ["8", "12", "16", "32"],
+      "correta": 2,
+      "resolucao": "Cada moeda possui 2 resultados possíveis (cara ou coroa). Para 4 moedas, temos 2 × 2 × 2 × 2 = 2⁴ = 16 resultados."
+    },
+    {
+      "id": "f1_08",
+      "topico": "Princípio Fundamental da Contagem",
+      "narrativa": "Você encontra um cofre antigo cujo mecanismo exige uma senha formada por duas letras seguidas de um algarismo.",
+      "enunciado": "Dispondo das vogais A, E, I, O, U para as letras e dos dígitos pares 2, 4, 6, 8 para o algarismo, quantas senhas distintas podem ser criadas podendo repetir letras?",
+      "alternativas": ["80", "100", "120", "125"],
+      "correta": 1,
+      "resolucao": "São 5 opções para a 1ª letra, 5 para a 2ª letra (pois pode repetir) e 4 opções para o dígito par: 5 × 5 × 4 = 100 senhas."
+    },
+    {
+      "id": "f1_09",
+      "topico": "Princípio Fundamental da Contagem",
+      "narrativa": "Para desativar uma armadilha de dardos, você precisa pressionar um botão em cada um dos 3 totens da sala.",
+      "enunciado": "Cada totem possui 4 botões marcados com as estações do ano (Primavera, Verão, Outono, Inverno). De quantas maneiras diferentes você pode apertar um botão em cada totem?",
+      "alternativas": ["12", "24", "64", "81"],
+      "correta": 2,
+      "resolucao": "Cada um dos 3 totens oferece 4 escolhas independentes. Pelo PFC: 4 × 4 × 4 = 64 maneiras."
+    },
+    {
+      "id": "f1_10",
+      "topico": "Princípio Fundamental da Contagem",
+      "narrativa": "Um pergaminho na parede descreve o ritual de invocação de uma ponte luminosa sobre o abismo.",
+      "enunciado": "O ritual pede que você acenda 1 tocha entre 5 disponíveis, toque 1 sino entre 3 disponíveis e leia 1 runa entre 7 disponíveis. Quantos rituais distintos podem ser executados?",
+      "alternativas": ["15", "35", "105", "210"],
+      "correta": 2,
+      "resolucao": "Multiplicando as escolhas de cada etapa pelo PFC: 5 × 3 × 7 = 105 rituais distintos."
+    },
+    {
+      "id": "f1_11",
+      "topico": "Princípio Fundamental da Contagem",
+      "narrativa": "Você precisa atravessar uma sala quadrada entrando por uma porta norte e saindo por uma porta sul.",
+      "enunciado": "Se há 5 portas na parede norte e 5 portas na parede sul, de quantas formas diferentes você pode entrar pela parede norte e sair pela parede sul?",
+      "alternativas": ["10", "20", "25", "50"],
+      "correta": 2,
+      "resolucao": "Há 5 escolhas de porta para entrar e 5 escolhas de porta para sair. Pelo PFC: 5 × 5 = 25 trajetos."
+    },
+    {
+      "id": "f1_12",
+      "topico": "Princípio Fundamental da Contagem",
+      "narrativa": "Dois dados místicos de 6 faces estão sobre um pedestal de obsidiana diante da porta de saída da primeira sala.",
+      "enunciado": "Ao lançar esses dois dados (um azul e um vermelho), quantos pares ordenados de resultados diferentes podem aparecer nas faces superiores?",
+      "alternativas": ["12", "18", "30", "36"],
+      "correta": 3,
+      "resolucao": "O dado azul tem 6 resultados possíveis e o dado vermelho também tem 6. Pelo PFC: 6 × 6 = 36 pares ordenados."
+    },
+    {
+      "id": "f1_13",
+      "topico": "Princípio Fundamental da Contagem",
+      "narrativa": "Um painel de cristal exige uma sequência de 4 luzes, onde cada luz pode ser ligada ou desligada.",
+      "enunciado": "Considerando que cada uma das 4 lâmpadas do painel tem apenas 2 estados possíveis (acesa ou apagada), quantas configurações luminosas distintas o painel pode exibir?",
+      "alternativas": ["8", "16", "24", "32"],
+      "correta": 1,
+      "resolucao": "Cada lâmpada tem 2 opções de estado. Para 4 lâmpadas: 2 × 2 × 2 × 2 = 16 configurações."
+    },
+    {
+      "id": "f1_14",
+      "topico": "Princípio Fundamental da Contagem",
+      "narrativa": "No último desafio da primeira câmara, um mecanismo pede um código de 2 dígitos ímpares sem repetição.",
+      "enunciado": "Usando apenas os algarismos ímpares (1, 3, 5, 7, 9), quantos números de 2 algarismos distintos podem ser formados?",
+      "alternativas": ["10", "20", "25", "30"],
+      "correta": 1,
+      "resolucao": "Existem 5 algarismos ímpares. Para o primeiro dígito há 5 opções e, como devem ser distintos, restam 4 opções para o segundo: 5 × 4 = 20 números."
+    }
+  ],
+  "fase_2": [
+    {
+      "id": "f2_01",
+      "topico": "Permutação Simples",
+      "narrativa": "Na segunda sala, quatro estátuas de cavaleiros antigos bloqueiam o corredor e precisam ser alinhadas em uma fila de pedestais.",
+      "enunciado": "De quantas maneiras diferentes as 4 estátuas distintas podem ser organizadas lado a lado em 4 pedestais?",
+      "alternativas": ["12", "16", "24", "48"],
+      "correta": 2,
+      "resolucao": "Trata-se de uma permutação simples de 4 elementos: P₄ = 4! = 4 × 3 × 2 × 1 = 24 maneiras."
+    },
+    {
+      "id": "f2_02",
+      "topico": "Permutação com Repetição",
+      "narrativa": "Uma placa de pedra exibe a palavra MAGIA gravada em letras móveis. Para abrir a porta, você deve formar anagramas com ela.",
+      "enunciado": "Quantos anagramas distintos podem ser formados utilizando todas as letras da palavra MAGIA?",
+      "alternativas": ["24", "60", "120", "240"],
+      "correta": 1,
+      "resolucao": "A palavra MAGIA tem 5 letras, com a letra 'A' repetida 2 vezes. Usamos permutação com repetição: P₅² = 5! / 2! = 120 / 2 = 60 anagramas."
+    },
+    {
+      "id": "f2_03",
+      "topico": "Permutação Simples",
+      "narrativa": "Cinco grimórios de cores diferentes caíram de uma estante encantada e precisam ser recolocados em ordem.",
+      "enunciado": "De quantos modos distintos os 5 livros diferentes podem ser enfileirados em uma prateleira?",
+      "alternativas": ["25", "60", "120", "720"],
+      "correta": 2,
+      "resolucao": "Permutação simples de 5 elementos distintos: P₅ = 5! = 5 × 4 × 3 × 2 × 1 = 120 modos."
+    },
+    {
+      "id": "f2_04",
+      "topico": "Permutação Simples",
+      "narrativa": "Um espelho mágico reflete a palavra PORTA embaralhada e pede o total de combinações possíveis de suas letras.",
+      "enunciado": "Quantos anagramas (com ou sem sentido) possui a palavra PORTA?",
+      "alternativas": ["60", "100", "120", "240"],
+      "correta": 2,
+      "resolucao": "A palavra PORTA possui 5 letras todas distintas. Logo, o total de anagramas é P₅ = 5! = 120."
+    },
+    {
+      "id": "f2_05",
+      "topico": "Permutação com Repetição",
+      "narrativa": "Para atravessar um tabuleiro no chão da biblioteca, você deve dar 6 passos: 4 para o norte e 2 para o leste.",
+      "enunciado": "De quantas sequências diferentes você pode ordenar esses 4 passos para o norte (N) e 2 passos para o leste (L)?",
+      "alternativas": ["12", "15", "24", "30"],
+      "correta": 1,
+      "resolucao": "É uma permutação com repetição da sequência NNNNLL (6 elementos, com 4 repetidos e 2 repetidos): 6! / (4! · 2!) = 720 / (24 · 2) = 15 sequências."
+    },
+    {
+      "id": "f2_06",
+      "topico": "Permutação com Repetição",
+      "narrativa": "O busto de um sábio murmura a palavra ARARA e exige saber quantas palavras diferentes suas letras podem formar.",
+      "enunciado": "Quantos anagramas distintos existem para a palavra ARARA?",
+      "alternativas": ["10", "15", "20", "60"],
+      "correta": 0,
+      "resolucao": "A palavra ARARA tem 5 letras, sendo 3 'A' e 2 'R'. Pela permutação com repetição: 5! / (3! · 2!) = 120 / (6 · 2) = 10 anagramas."
+    },
+    {
+      "id": "f2_07",
+      "topico": "Permutação Simples",
+      "narrativa": "Seis runas elementais distintas estão dispostas em linha sobre um altar de mármore.",
+      "enunciado": "De quantas maneiras diferentes podemos reorganizar a ordem dessas 6 runas na linha?",
+      "alternativas": ["120", "360", "720", "5040"],
+      "correta": 2,
+      "resolucao": "Permutação simples de 6 elementos distintos: P₆ = 6! = 6 × 5 × 4 × 3 × 2 × 1 = 720 maneiras."
+    },
+    {
+      "id": "f2_08",
+      "topico": "Permutação Simples",
+      "narrativa": "Um cadeado alfabético está travado na palavra CHAVE, mas o mecanismo exige que a letra C permaneça fixa na primeira posição.",
+      "enunciado": "Quantos anagramas da palavra CHAVE começam com a letra C?",
+      "alternativas": ["12", "24", "60", "120"],
+      "correta": 1,
+      "resolucao": "Com a letra 'C' fixa na 1ª posição, restam 4 letras distintas (H, A, V, E) para permutar nas outras posições: P₄ = 4! = 24 anagramas."
+    },
+    {
+      "id": "f2_09",
+      "topico": "Permutação Simples",
+      "narrativa": "Uma inscrição rúnica traz a palavra ENIGMA e pede o total de arrumações em que a letra A fique exatamente no final.",
+      "enunciado": "Quantos anagramas da palavra ENIGMA terminam com a letra A?",
+      "alternativas": ["24", "60", "120", "720"],
+      "correta": 2,
+      "resolucao": "A palavra ENIGMA tem 6 letras distintas. Fixando 'A' na última posição, permutamos as 5 letras restantes: P₅ = 5! = 120 anagramas."
+    },
+    {
+      "id": "f2_10",
+      "topico": "Permutação com Repetição",
+      "narrativa": "Sete moedas idênticas em tamanho, mas sendo 4 de ouro e 3 de prata, devem ser empilhadas em uma coluna vertical.",
+      "enunciado": "Considerando indistinguíveis as moedas do mesmo metal, quantas pilhas visualmente diferentes podem ser formadas com as 7 moedas?",
+      "alternativas": ["21", "35", "42", "70"],
+      "correta": 1,
+      "resolucao": "Permutação de 7 elementos com repetições de 4 (ouro) e 3 (prata): 7! / (4! · 3!) = 5040 / (24 · 6) = 35 pilhas."
+    },
+    {
+      "id": "f2_11",
+      "topico": "Permutação com Repetição",
+      "narrativa": "Um pedestal gira letras de bronze formando a palavra TESOURO para testar sua lógica.",
+      "enunciado": "Quantos anagramas distintos podem ser formados com todas as letras da palavra TESOURO?",
+      "alternativas": ["1260", "2520", "5040", "720"],
+      "correta": 1,
+      "resolucao": "A palavra TESOURO possui 7 letras, com apenas a letra 'O' repetida 2 vezes: P₇² = 7! / 2! = 5040 / 2 = 2520 anagramas."
+    },
+    {
+      "id": "f2_12",
+      "topico": "Permutação Simples",
+      "narrativa": "Você encontra 5 chaves de formatos totalmente diferentes penduradas em um quadro linear com 5 ganchos.",
+      "enunciado": "De quantas formas diferentes é possível pendurar uma chave em cada um dos 5 ganchos?",
+      "alternativas": ["20", "25", "60", "120"],
+      "correta": 3,
+      "resolucao": "Como são 5 chaves distintas para 5 posições, calculamos a permutação simples: P₅ = 5! = 120 formas."
+    },
+    {
+      "id": "f2_13",
+      "topico": "Permutação com Repetição",
+      "narrativa": "Uma lápide antiga exibe a palavra BATALHA e desafia você a calcular suas permutações.",
+      "enunciado": "Quantos anagramas distintos a palavra BATALHA possui?",
+      "alternativas": ["420", "840", "1680", "5040"],
+      "correta": 1,
+      "resolucao": "BATALHA tem 7 letras, sendo que a letra 'A' aparece 3 vezes. Logo: P₇³ = 7! / 3! = 5040 / 6 = 840 anagramas."
+    },
+    {
+      "id": "f2_14",
+      "topico": "Permutação com Repetição",
+      "narrativa": "O mecanismo final da biblioteca exibe os dígitos 1, 1, 2, 2, 3 em blocos soltos.",
+      "enunciado": "Quantos números inteiros positivos de 5 algarismos podem ser formados permutando todos esses cinco blocos?",
+      "alternativas": ["20", "30", "60", "120"],
+      "correta": 1,
+      "resolucao": "Temos 5 algarismos com dois '1' e dois '2'. Pela permutação com repetição: 5! / (2! · 2!) = 120 / 4 = 30 números."
+    }
+  ],
+  "fase_3": [
+    {
+      "id": "f3_01",
+      "topico": "Arranjo Simples",
+      "narrativa": "Na terceira câmara, um cofre mecânico exige uma senha de 3 dígitos distintos escolhidos entre 7 teclas numeradas.",
+      "enunciado": "Dispondo dos algarismos 1, 2, 3, 4, 5, 6 e 7, quantas senhas de 3 algarismos distintos podem ser formadas?",
+      "alternativas": ["35", "120", "210", "343"],
+      "correta": 2,
+      "resolucao": "A ordem dos dígitos importa e não há repetição, caracterizando um Arranjo Simples: A₇,₃ = 7! / (7-3)! = 7 × 6 × 5 = 210 senhas."
+    },
+    {
+      "id": "f3_02",
+      "topico": "Arranjo Simples",
+      "narrativa": "Seis guerreiros fantasmagóricos disputam um torneio ilusório na arena central da sala para liberar o portão.",
+      "enunciado": "Entre os 6 guerreiros, de quantas maneiras diferentes pode ser formado o pódio com 1º, 2º e 3º lugares?",
+      "alternativas": ["20", "60", "120", "216"],
+      "correta": 2,
+      "resolucao": "Como as posições (1º, 2º e 3º) são distintas, a ordem importa: A₆,₃ = 6 × 5 × 4 = 120 pódios possíveis."
+    },
+    {
+      "id": "f3_03",
+      "topico": "Arranjo Simples",
+      "narrativa": "Um altar possui 3 nichos numerados (Esquerda, Centro e Direita) e há 8 cristais de cores diferentes sobre uma bandeja.",
+      "enunciado": "De quantos modos distintos podemos colocar 1 cristal em cada um dos 3 nichos, usando cristais diferentes?",
+      "alternativas": ["56", "168", "336", "512"],
+      "correta": 2,
+      "resolucao": "Cada nicho tem uma posição específica, então a ordem importa: A₈,₃ = 8 × 7 × 6 = 336 modos."
+    },
+    {
+      "id": "f3_04",
+      "topico": "Arranjo Simples",
+      "narrativa": "Você precisa criar uma sequência de ataque com 4 feitiços diferentes escolhidos de um pergaminho que contém 6 feitiços.",
+      "enunciado": "Sabendo que a ordem em que os feitiços são lançados altera o efeito e nenhum pode ser repetido, quantas sequências de 4 feitiços existem?",
+      "alternativas": ["15", "120", "360", "720"],
+      "correta": 2,
+      "resolucao": "Arranjo simples de 6 elementos tomados 4 a 4: A₆,₄ = 6 × 5 × 4 × 3 = 360 sequências."
+    },
+    {
+      "id": "f3_05",
+      "topico": "Arranjo Simples",
+      "narrativa": "Um painel de pedra possui 9 letras rúnicas distintas. A fechadura abre com uma palavra-chave de 2 letras diferentes.",
+      "enunciado": "Quantas palavras-chave de 2 letras distintas podem ser formadas a partir dessas 9 letras?",
+      "alternativas": ["36", "72", "81", "90"],
+      "correta": 1,
+      "resolucao": "A ordem das letras diferencia a palavra-chave (ex: AB ≠ BA). Logo: A₉,₂ = 9 × 8 = 72 palavras-chave."
+    },
+    {
+      "id": "f3_06",
+      "topico": "Arranjo Simples",
+      "narrativa": "O espírito do alquimista pede que você enfileire 3 poções distintas em um suporte de 5 espaços numerados de 1 a 5.",
+      "enunciado": "De quantas maneiras diferentes as 3 poções podem ocupar 3 dos 5 espaços numerados?",
+      "alternativas": ["10", "30", "60", "125"],
+      "correta": 2,
+      "resolucao": "Cada poção é distinta e ocupará um espaço numerado específico: A₅,₃ = 5 × 4 × 3 = 60 maneiras."
+    },
+    {
+      "id": "f3_07",
+      "topico": "Arranjo Simples",
+      "narrativa": "Uma roda dentada exibe os algarismos 1, 2, 3, 4, 5, 6, 7, 8 e 9. O mecanismo exige um número par de 3 algarismos distintos.",
+      "enunciado": "Quantos números pares de 3 algarismos distintos podem ser formados com os dígitos de 1 a 9?",
+      "alternativas": ["168", "224", "288", "504"],
+      "correta": 1,
+      "resolucao": "Para ser par, o último algarismo tem 4 opções (2, 4, 6 ou 8). Sem repetir dígitos, restam 8 opções para o 1º e 7 para o 2º: 8 × 7 × 4 = 224 números."
+    },
+    {
+      "id": "f3_08",
+      "topico": "Arranjo Simples",
+      "narrativa": "Um tabuleiro de teletransporte possui 10 casas numeradas de 1 a 10. Dois cristais (um rubi e uma safira) devem ser colocados em casas diferentes.",
+      "enunciado": "De quantos modos distintos podemos posicionar o rubi e a safira nas 10 casas sem que ocupem a mesma casa?",
+      "alternativas": ["45", "90", "100", "120"],
+      "correta": 1,
+      "resolucao": "Como os cristais são diferentes (rubi e safira), trocar suas casas gera uma configuração nova: A₁₀,₂ = 10 × 9 = 90 modos."
+    },
+    {
+      "id": "f3_09",
+      "topico": "Arranjo Simples",
+      "narrativa": "Para abrir o cofre do tesouro menor, você deve formar um número de 4 algarismos distintos usando os dígitos 0, 1, 2, 3, 4 e 5.",
+      "enunciado": "Lembrando que um número de 4 algarismos não pode começar com zero, quantos números distintos podem ser formados?",
+      "alternativas": ["240", "300", "360", "720"],
+      "correta": 1,
+      "resolucao": "O 1º dígito não pode ser 0 (5 opções). Para os 3 dígitos seguintes, arranjamos os 5 algarismos restantes: 5 × A₅,₃ = 5 × (5 × 4 × 3) = 300 números."
+    },
+    {
+      "id": "f3_10",
+      "topico": "Arranjo Simples",
+      "narrativa": "Sete bandeiras de clãs diferentes estão guardadas em um baú. Você deve hastear 4 delas em 4 mastros alinhados da esquerda para a direita.",
+      "enunciado": "De quantas maneiras diferentes as 4 bandeiras podem ser hasteadas nos 4 mastros?",
+      "alternativas": ["35", "210", "840", "2401"],
+      "correta": 2,
+      "resolucao": "A ordem nos mastros importa e as bandeiras são distintas: A₇,₄ = 7 × 6 × 5 × 4 = 840 maneiras."
+    },
+    {
+      "id": "f3_11",
+      "topico": "Arranjo Simples",
+      "narrativa": "Um enigma sonoro exige que você toque uma melodia de 3 notas musicais diferentes escolhidas entre as 7 notas naturais (Dó, Ré, Mi, Fá, Sol, Lá, Si).",
+      "enunciado": "Quantas melodias distintas de 3 notas diferentes podem ser tocadas?",
+      "alternativas": ["35", "105", "210", "343"],
+      "correta": 2,
+      "resolucao": "Em uma melodia, a ordem das notas define a música: A₇,₃ = 7 × 6 × 5 = 210 melodias."
+    },
+    {
+      "id": "f3_12",
+      "topico": "Arranjo Simples",
+      "narrativa": "Cinco aventureiros aprisionados anteriormente deixaram uma mensagem: apenas 2 cargos (Líder e Batedor) podem ser atribuídos para abrir a porta.",
+      "enunciado": "Entre 8 personagens disponíveis, de quantas maneiras distintas podemos escolher 1 Líder e 1 Batedor (pessoas diferentes)?",
+      "alternativas": ["28", "56", "64", "112"],
+      "correta": 1,
+      "resolucao": "Os cargos são distintos, logo a ordem importa: A₈,₂ = 8 × 7 = 56 maneiras."
+    },
+    {
+      "id": "f3_13",
+      "topico": "Arranjo Simples",
+      "narrativa": "O último cadeado da Galeria dos Espelhos pede um número ímpar de 3 algarismos distintos formado pelos dígitos 1, 2, 3, 4 e 5.",
+      "enunciado": "Quantos números ímpares de 3 algarismos distintos podem ser formados com esses 5 dígitos?",
+      "alternativas": ["24", "36", "48", "60"],
+      "correta": 1,
+      "resolucao": "O último algarismo deve ser ímpar (1, 3 ou 5: 3 opções). Para os dois primeiros lugares, arranjamos os 4 dígitos restantes: A₄,₂ × 3 = (4 × 3) × 3 = 36 números."
+    }
+  ],
+  "fase_4": [
+    {
+      "id": "f4_01",
+      "topico": "Combinação Simples",
+      "narrativa": "Na quarta câmara, você encontra 8 estatuetas de criaturas místicas e precisa colocar 3 delas juntas dentro de um caldeirão de sacrifício.",
+      "enunciado": "Como todas serão colocadas juntas ao mesmo tempo, a ordem não importa. De quantas maneiras diferentes você pode escolher 3 das 8 estatuetas?",
+      "alternativas": ["24", "56", "168", "336"],
+      "correta": 1,
+      "resolucao": "Como a ordem de escolha não altera o conjunto no caldeirão, usamos Combinação Simples: C₈,₃ = 8! / (3! · 5!) = (8 × 7 × 6) / 6 = 56 maneiras."
+    },
+    {
+      "id": "f4_02",
+      "topico": "Combinação Simples",
+      "narrativa": "Sete espíritos guardiões oferecem ajuda, mas o selo da porta permite convocar apenas um grupo de 4 espíritos sem hierarquia entre eles.",
+      "enunciado": "Quantos grupos diferentes de 4 espíritos podem ser formados a partir dos 7 disponíveis?",
+      "alternativas": ["21", "28", "35", "210"],
+      "correta": 2,
+      "resolucao": "Combinação simples de 7 elementos tomados 4 a 4: C₇,₄ = 7! / (4! · 3!) = (7 × 6 × 5) / 6 = 35 grupos."
+    },
+    {
+      "id": "f4_03",
+      "topico": "Combinação Simples",
+      "narrativa": "Um tabuleiro estelar desenhado no teto possui 9 estrelas brilhantes, sendo que quaisquer 3 delas nunca estão alinhadas.",
+      "enunciado": "Quantos triângulos distintos podem ser formados ligando 3 dessas 9 estrelas como vértices?",
+      "alternativas": ["27", "84", "252", "504"],
+      "correta": 1,
+      "resolucao": "Um triângulo é determinado por 3 vértices não colineares, independentemente da ordem: C₉,₃ = (9 × 8 × 7) / 3! = 504 / 6 = 84 triângulos."
+    },
+    {
+      "id": "f4_04",
+      "topico": "Combinação Simples",
+      "narrativa": "Em uma mesa alquímica há 10 ingredientes raros. Uma poção de revelação exige misturar exatamente 2 ingredientes quaisquer.",
+      "enunciado": "Quantas combinações distintas de 2 ingredientes podem ser feitas a partir dos 10 disponíveis?",
+      "alternativas": ["20", "45", "90", "100"],
+      "correta": 1,
+      "resolucao": "A mistura de A com B é igual à de B com A. Logo: C₁₀,₂ = (10 × 9) / 2! = 45 combinações."
+    },
+    {
+      "id": "f4_05",
+      "topico": "Combinação Simples",
+      "narrativa": "Seis emissários de reinos antigos estão reunidos em círculo e cada um deve apertar a mão de todos os outros uma única vez.",
+      "enunciado": "Quantos apertos de mão ocorrerão ao todo entre os 6 emissários?",
+      "alternativas": ["12", "15", "30", "36"],
+      "correta": 1,
+      "resolucao": "Cada aperto de mão envolve um par de pessoas (sem ordem): C₆,₂ = (6 × 5) / 2 = 15 apertos de mão."
+    },
+    {
+      "id": "f4_06",
+      "topico": "Combinação Simples",
+      "narrativa": "Você encontrou um grimório com 12 feitiços defensivos, mas seu anel arcano só consegue armazenar 3 feitiços simultaneamente.",
+      "enunciado": "De quantos modos distintos você pode escolher os 3 feitiços que ficarão armazenados no anel?",
+      "alternativas": ["36", "132", "220", "1320"],
+      "correta": 2,
+      "resolucao": "Escolha de um subconjunto de 3 feitiços entre 12: C₁₂,₃ = (12 × 11 × 10) / 3! = 1320 / 6 = 220 modos."
+    },
+    {
+      "id": "f4_07",
+      "topico": "Combinação Simples",
+      "narrativa": "Um mosaico no chão mostra um octógono regular com todos os seus 8 vértices conectados por linhas douradas.",
+      "enunciado": "Quantos segmentos de reta ao todo (incluindo lados e diagonais) ligam pares de vértices desse octógono?",
+      "alternativas": ["16", "20", "28", "56"],
+      "correta": 2,
+      "resolucao": "Cada par de vértices define um único segmento de reta: C₈,₂ = (8 × 7) / 2 = 28 segmentos (8 lados + 20 diagonais)."
+    },
+    {
+      "id": "f4_08",
+      "topico": "Combinação Simples",
+      "narrativa": "Para desbloquear o selo da sabedoria, você deve selecionar 5 livros dentre 9 disponíveis para colocar em uma balança mágica.",
+      "enunciado": "De quantas maneiras diferentes esse conjunto de 5 livros pode ser escolhido?",
+      "alternativas": ["45", "126", "252", "15120"],
+      "correta": 1,
+      "resolucao": "Combinação simples: C₉,₅ = 9! / (5! · 4!) = (9 × 8 × 7 × 6) / 24 = 126 maneiras."
+    },
+    {
+      "id": "f4_09",
+      "topico": "Combinação Simples",
+      "narrativa": "Um cofre rúnico possui 8 botões e abre quando exatamente 6 deles são mantidos pressionados ao mesmo tempo.",
+      "enunciado": "Quantos grupos diferentes de 6 botões podem ser escolhidos para serem pressionados simultaneamente?",
+      "alternativas": ["14", "28", "48", "56"],
+      "correta": 1,
+      "resolucao": "Escolher 6 botões para pressionar equivale a escolher 2 para deixar soltos: C₈,₆ = C₈,₂ = (8 × 7) / 2 = 28 grupos."
+    },
+    {
+      "id": "f4_10",
+      "topico": "Combinação Simples",
+      "narrativa": "Um baralho arcano reduzido possui 10 cartas distintas. Você precisa comprar uma mão inicial com 4 cartas.",
+      "enunciado": "Quantas mãos diferentes de 4 cartas podem ser formadas a partir desse baralho de 10 cartas?",
+      "alternativas": ["40", "120", "210", "5040"],
+      "correta": 2,
+      "resolucao": "A ordem das cartas na mão não importa: C₁₀,₄ = (10 × 9 × 8 × 7) / 4! = 5040 / 24 = 210 mãos."
+    },
+    {
+      "id": "f4_11",
+      "topico": "Combinação Simples",
+      "narrativa": "Em uma parede há 7 pontos luminosos formando um heptágono convexo.",
+      "enunciado": "Quantas diagonais possui esse polígono de 7 lados?",
+      "alternativas": ["14", "21", "28", "35"],
+      "correta": 0,
+      "resolucao": "O total de segmentos ligando 2 vértices é C₇,₂ = 21. Subtraindo os 7 lados do polígono, temos 21 - 7 = 14 diagonais."
+    },
+    {
+      "id": "f4_12",
+      "topico": "Combinação Simples",
+      "narrativa": "Você precisa formar uma equipe de expedição com 3 membros escolhidos entre 11 aventureiros petrificados que podem ser despertados.",
+      "enunciado": "Sem distinção de cargos, quantas equipes diferentes de 3 membros podem ser formadas?",
+      "alternativas": ["33", "110", "165", "990"],
+      "correta": 2,
+      "resolucao": "Como não há cargos distintos, a ordem não importa: C₁₁,₃ = (11 × 10 × 9) / 3! = 990 / 6 = 165 equipes."
+    },
+    {
+      "id": "f4_13",
+      "topico": "Combinação Simples",
+      "narrativa": "O último enigma antes do salão do Chefão envolve 6 runas de fogo e 4 runas de água. Você precisa escolher apenas 3 runas de fogo.",
+      "enunciado": "De quantas maneiras distintas você pode escolher um conjunto de 3 runas de fogo dentre as 6 disponíveis?",
+      "alternativas": ["15", "20", "60", "120"],
+      "correta": 1,
+      "resolucao": "Como o pedido restringe-se às 6 runas de fogo: C₆,₃ = (6 × 5 × 4) / 3! = 120 / 6 = 20 maneiras."
+    }
+  ],
+  "fase_5": [
+    {
+      "id": "f5_01",
+      "topico": "Combinação com Restrições e PFC",
+      "narrativa": "O Arquimago Malakor ergue seu primeiro escudo invocando uma guarda de elite com 5 magos e 4 guerreiros.",
+      "enunciado": "Para romper o escudo, você deve calcular quantas comissões distintas de 4 guardas podem ser formadas contendo exatamente 2 magos e 2 guerreiros.",
+      "alternativas": ["16", "40", "60", "126"],
+      "correta": 2,
+      "resolucao": "Escolhemos 2 magos entre 5 (C₅,₂ = 10) e 2 guerreiros entre 4 (C₄,₂ = 6). Pelo PFC: 10 × 6 = 60 comissões."
+    },
+    {
+      "id": "f5_02",
+      "topico": "Permutação com Restrições",
+      "narrativa": "Malakor conjura 6 esferas de energia em linha, mas duas delas (Alfa e Ômega) são instáveis e precisam ficar sempre juntas.",
+      "enunciado": "De quantas maneiras diferentes as 6 esferas distintas podem ser alinhadas de modo que Alfa e Ômega permaneçam sempre lado a lado?",
+      "alternativas": ["120", "240", "480", "720"],
+      "correta": 1,
+      "resolucao": "Tratamos Alfa e Ômega como um único bloco. Permutamos 5 elementos (4 esferas + 1 bloco): 5! = 120. Como Alfa e Ômega podem trocar de lugar entre si (2! = 2), temos 120 × 2 = 240 maneiras."
+    },
+    {
+      "id": "f5_03",
+      "topico": "Permutação com Repetição e Restrição",
+      "narrativa": "Malakor lança uma maldição usando as letras da palavra ESCAPAR, exigindo que todas as vogais fiquem juntas.",
+      "enunciado": "Quantos anagramas da palavra ESCAPAR possuem todas as vogais juntas?",
+      "alternativas": ["180", "360", "720", "2520"],
+      "correta": 1,
+      "resolucao": "As vogais são E, A, A. Unindo-as em um bloco, permutamos 5 elementos (S, C, P, R e o bloco): 5! = 120. Internamente, o bloco EAA permuta de 3! / 2! = 3 modos. Total: 120 × 3 = 360 anagramas."
+    },
+    {
+      "id": "f5_04",
+      "topico": "Combinação com Restrição (Complementar)",
+      "narrativa": "Para contra-atacar o raio sombrio do chefão, você precisa escolher 3 runas entre 5 de luz e 4 de sombra, garantindo pelo menos 1 runa de luz.",
+      "enunciado": "De quantos modos distintos você pode escolher 3 runas dentre as 9 disponíveis de modo que haja pelo menos 1 runa de luz?",
+      "alternativas": ["60", "74", "80", "84"],
+      "correta": 2,
+      "resolucao": "Usamos o complementar: do total de grupos de 3 runas (C₉,₃ = 84), subtraímos os grupos que não têm nenhuma runa de luz, ou seja, só de sombra (C₄,₃ = 4). Assim: 84 - 4 = 80 modos."
+    },
+    {
+      "id": "f5_05",
+      "topico": "Integração: Combinação e Permutação",
+      "narrativa": "O trono de Malakor é cercado por 5 pilares onde devem ser colocados 3 cristais escolhidos dentre 6 disponíveis, e depois ativados em uma ordem específica.",
+      "enunciado": "Você deve primeiro escolher 3 dos 6 cristais e depois definir a ordem de ativação deles. Quantas sequências de ativação diferentes existem?",
+      "alternativas": ["20", "60", "120", "720"],
+      "correta": 2,
+      "resolucao": "Integramos Combinação e Permutação: escolhemos 3 cristais entre 6 (C₆,₃ = 20) e permutamos sua ordem de ativação (3! = 6). Total: 20 × 6 = 120 sequências."
+    },
+    {
+      "id": "f5_06",
+      "topico": "Permutação com Restrições",
+      "narrativa": "Malakor invoca 5 demônios menores (A, B, C, D, E) em fila, mas proíbe que A e B fiquem lado a lado para evitar que se fundam.",
+      "enunciado": "De quantas maneiras diferentes os 5 demônios podem ser enfileirados de modo que A e B NÃO fiquem juntos?",
+      "alternativas": ["48", "60", "72", "96"],
+      "correta": 2,
+      "resolucao": "Total de permutações dos 5 demônios: 5! = 120. Permutações com A e B juntos (bloco AB + 3 demônios): 4! × 2! = 48. Subtraindo: 120 - 48 = 72 maneiras."
+    },
+    {
+      "id": "f5_07",
+      "topico": "Integração: Combinação e Permutação",
+      "narrativa": "O escudo rúnico do Arquimago exige uma senha de 4 letras distintas formada por 2 consoantes e 2 vogais.",
+      "enunciado": "Dispondo de 5 consoantes e 3 vogais, quantas senhas de 4 letras distintas podem ser criadas com exatamente 2 consoantes e 2 vogais em qualquer ordem?",
+      "alternativas": ["30", "180", "360", "720"],
+      "correta": 3,
+      "resolucao": "1º) Escolhemos 2 consoantes: C₅,₂ = 10. 2º) Escolhemos 2 vogais: C₃,₂ = 3. 3º) Permutamos as 4 letras escolhidas: 4! = 24. Pelo PFC: 10 × 3 × 24 = 720 senhas."
+    },
+    {
+      "id": "f5_08",
+      "topico": "Combinação com Restrições",
+      "narrativa": "Malakor tenta confundir sua mente com 7 pergaminhos: 4 vermelhos e 3 azuis. Você deve escolher 4 pergaminhos com maioria vermelha.",
+      "enunciado": "Quantas escolhas distintas de 4 pergaminhos possuem mais pergaminhos vermelhos do que azuis?",
+      "alternativas": ["12", "13", "18", "35"],
+      "correta": 1,
+      "resolucao": "Para haver mais vermelhos que azuis em um grupo de 4, temos dois casos: (3 vermelhos e 1 azul) = C₄,₃ × C₃,₁ = 4 × 3 = 12; ou (4 vermelhos e 0 azuis) = C₄,₄ × C₃,₀ = 1 × 1 = 1. Somando: 12 + 1 = 13 escolhas."
+    },
+    {
+      "id": "f5_09",
+      "topico": "Permutação e Inclusão-Exclusão",
+      "narrativa": "O cetro do chefão dispara raios segundo os anagramas da palavra MAGO que começam com vogal ou terminam com consoante.",
+      "enunciado": "Quantos anagramas da palavra MAGO começam com vogal OU terminam com consoante?",
+      "alternativas": ["12", "16", "20", "24"],
+      "correta": 1,
+      "resolucao": "Pelo Princípio da Inclusão-Exclusão: anagramas que começam com vogal (A ou O) = 2 × 3! = 12; que terminam com consoante (M ou G) = 3! × 2 = 12; e que satisfazem ambas as condições = 2 × 2! × 2 = 8. Logo: 12 + 12 - 8 = 16 anagramas."
+    },
+    {
+      "id": "f5_10",
+      "topico": "Integração: Combinação e Permutação",
+      "narrativa": "Seis guerreiros espectrais (entre eles o Capitão) avançam contra você, mas apenas 4 cabem na ponte estreita em fila.",
+      "enunciado": "Quantas filas diferentes de 4 guerreiros podem ser formadas dentre os 6, de modo que o Capitão esteja obrigatoriamente presente na fila?",
+      "alternativas": ["60", "120", "240", "360"],
+      "correta": 2,
+      "resolucao": "Como o Capitão é obrigatório, escolhemos outros 3 guerreiros entre os 5 restantes (C₅,₃ = 10) e organizamos os 4 na fila (4! = 24). Total: 10 × 24 = 240 filas."
+    },
+    {
+      "id": "f5_11",
+      "topico": "Combinação com Restrições",
+      "narrativa": "O penúltimo selo de Malakor exibe 8 runas: 5 de ataque e 3 de defesa. Você deve selecionar 4 runas, mas duas runas específicas de ataque (Fúria e Trovão) não podem ser escolhidas juntas.",
+      "enunciado": "De quantos modos distintos você pode escolher 4 runas dentre as 8 disponíveis sem que Fúria e Trovão estejam ambas no grupo?",
+      "alternativas": ["40", "55", "60", "70"],
+      "correta": 1,
+      "resolucao": "Total de escolhas sem restrição: C₈,₄ = 70. Escolhas proibidas (com Fúria e Trovão juntas, restando escolher 2 das outras 6): C₆,₂ = 15. Subtraindo: 70 - 15 = 55 modos."
+    },
+    {
+      "id": "f5_12",
+      "topico": "Arranjo com Restrições",
+      "narrativa": "Com apenas um escudo restante, Malakor cria um código de 4 algarismos distintos usando os dígitos 1, 2, 3, 4, 5 e 6, exigindo que o número seja maior que 4000.",
+      "enunciado": "Quantos números de 4 algarismos distintos maiores que 4000 podem ser formados com os dígitos de 1 a 6?",
+      "alternativas": ["120", "180", "240", "360"],
+      "correta": 1,
+      "resolucao": "O 1º algarismo deve ser 4, 5 ou 6 (3 opções). Para as 3 posições restantes, arranjamos os 5 dígitos que sobraram: 3 × A₅,₃ = 3 × (5 × 4 × 3) = 180 números."
+    },
+    {
+      "id": "f5_13",
+      "topico": "Integração: Casos e Permutação com Repetição",
+      "narrativa": "O golpe final! O coração arcano de Malakor possui 6 cristais (4 rubis idênticos e 2 safiras idênticas) que devem ser inseridos em 4 encaixes em linha.",
+      "enunciado": "Quantas sequências visualmente distintas de 4 cristais podem ser formadas escolhendo 4 desses 6 cristais (4 rubis iguais e 2 safiras iguais) e colocando-os em fila?",
+      "alternativas": ["6", "11", "15", "24"],
+      "correta": 1,
+      "resolucao": "Dividimos nos 3 casos possíveis de composição dos 4 cristais: (4 rubis) = 4!/4! = 1; (3 rubis e 1 safira) = 4!/(3!·1!) = 4; (2 rubis e 2 safiras) = 4!/(2!·2!) = 6. Somando os casos: 1 + 4 + 6 = 11 sequências."
+    }
+  ]
+}
