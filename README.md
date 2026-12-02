@@ -39,21 +39,30 @@ O jogo é dividido em 5 salas temáticas, cobrindo os principais tópicos da An�
 ## 📂 Estrutura do Repositório
 
 ```text
-escape-room-combinatoria/
+math_game/
 ├── assets/
-│   ├── fonts/             # Tipografias utilizadas na interface
-│   ├── images/            # Cenários das salas, personagens e sprites do chefão
-│   └── sounds/            # Trilha sonora e efeitos de acerto, dano e vitória
+│   ├── audio/                   # Trilha sonora e efeitos de acerto, dano e vitória
+│   └── images/                  # Cenários das salas, personagens e sprites do chefão
 ├── data/
-│   └── questoes.json      # Banco completo com 67 questões verificadas e resolvidas
-├── docs/
-│   └── banco_questoes.md  # Documento de apoio com enunciados, respostas e resoluções
+│   └── questions.json           # Banco completo com 67 questões verificadas e resolvidas
 ├── src/
-│   ├── engine.py          # Lógica das fases, sorteio sem repetição, vidas e pontuação
-│   └── ui.py              # Componentes visuais, caixas de diálogo e barras de status
-├── main.py                # Ponto de entrada e loop principal do jogo
-├── requirements.txt       # Dependências do projeto
-└── README.md
+│   ├── core/
+│   │   ├── __init__.py
+│   │   └── settings.py          # Configurações globais (resolução, cores, FPS e constantes)
+│   ├── screens/                 # Telas do jogo (início, gameplay, transição, vitória e derrota)
+│   ├── systems/
+│   │   ├── __init__.py
+│   │   ├── audio_manager.py     # Gerenciamento de trilha sonora e efeitos sonoros
+│   │   ├── combat_manager.py    # Lógica de combate, vidas (HP) e escudos do chefão
+│   │   └── question_manager.py  # Sorteio sem repetição, validação e avanço de fases
+│   ├── utils/
+│   │   ├── __init__.py
+│   │   ├── animations.py        # Animações e transições visuais
+│   │   └── assets.py            # Carregamento e cache de imagens e recursos gráficos
+│   └── __init__.py
+├── main.py                      # Ponto de entrada e loop principal do jogo
+├── requirements.txt             # Dependências do projeto
+└── README.md                    # Documentação do projeto
 ```
 
 ---
