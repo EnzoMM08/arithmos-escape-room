@@ -31,7 +31,7 @@ O jogo é dividido em 5 salas temáticas, cobrindo os principais tópicos da An�
 ## 🛠️ Tecnologias Utilizadas
 
 * **Python 3**
-* **Pygame-CE** (interface gráfica, animações, eventos e sistema de áudio)
+* **Pygame** (interface gráfica, animações, eventos e sistema de áudio)
 * **JSON** (estruturação do banco de questões, gabaritos e resoluções)
 
 ---
