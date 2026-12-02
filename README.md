@@ -10,11 +10,11 @@ O jogo é dividido em 5 salas temáticas, cobrindo os principais tópicos da An�
 
 | Fase | Câmara | Nível | Acertos Exigidos | Questões no Banco | Conteúdos Abordados |
 | :--- | :--- | :--- | :---: | :---: | :--- |
-| **1** | Câmara do Portão Rúnico | Fácil | 1 | 14 | Princípio Fundamental da Contagem (PFC) |
-| **2** | Biblioteca dos Anagramas | Básico | 2 | 14 | Permutação Simples e com Repetição |
-| **3** | Galeria dos Espelhos | Intermediário | 2 | 13 | Arranjo Simples |
-| **4** | Santuário das Runas | Avançado | 3 | 13 | Combinação Simples |
-| **5** | Trono do Arquimago Malakor | Difícil | 4 | 13 | Problemas com Restrições e Integração de Conceitos |
+| **1** | Câmara do Portão Rúnico | Fácil | 2 | 14 | Princípio Fundamental da Contagem (PFC) |
+| **2** | Biblioteca dos Anagramas | Básico | 3 | 14 | Permutação Simples e com Repetição |
+| **3** | Galeria dos Espelhos | Intermediário | 5 | 13 | Arranjo Simples |
+| **4** | Santuário das Runas | Avançado | 7 | 13 | Combinação Simples |
+| **5** | Trono do Arquimago Malakor | Difícil | 10 | 13 | Problemas com Restrições e Integração de Conceitos |
 | **Total** | — | — | **12** | **67** | — |
 
 ---
