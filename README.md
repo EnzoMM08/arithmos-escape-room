@@ -15,7 +15,7 @@ O jogo é dividido em 5 salas temáticas, cobrindo os principais tópicos da An�
 | **3** | Galeria dos Espelhos | Intermediário | 5 | 13 | Arranjo Simples |
 | **4** | Santuário das Runas | Avançado | 7 | 13 | Combinação Simples |
 | **5** | Trono do Arquimago Malakor | Difícil | 10 | 13 | Problemas com Restrições e Integração de Conceitos |
-| **Total** | — | — | **24** | **67** | — |
+| **Total** | — | — | **27** | **67** | — |
 
 ---
 
