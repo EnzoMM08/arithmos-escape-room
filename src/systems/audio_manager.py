@@ -10,7 +10,7 @@ class AudioManager:
         self.audio_dir = Path(audio_dir)
         self.sounds = {}
 
-        self.music_path = self.audio_dir / "gameplay.mp3"
+        self.music_path = self.audio_dir / "math_game_music.wav"
 
         try:
             if not pygame.mixer.get_init():
