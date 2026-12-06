@@ -1,37 +1,43 @@
-# 🏰 Escape Room RPG: A Masmorra de Arithmos
+# 🏰 ARITHMOS — Escape Room RPG de Análise Combinatória
 
-Jogo digital educativo no estilo **Escape Room RPG** desenvolvido em Python, voltado para a prática de **Análise Combinatória** do Ensino Médio. Preso nas profundezas da Masmorra de Arithmos, o jogador deve atravessar cinco câmaras com dificuldade progressiva, decifrar enigmas matemáticos e derrotar o chefão final, **Arquimago Malakor**, acumulando **12 acertos** para conquistar a liberdade.
+Jogo digital educativo no estilo **Escape Room RPG** desenvolvido em Python e Pygame, voltado para a prática de **Análise Combinatória** do Ensino Médio. O jogador atravessa cinco regiões temáticas com dificuldade progressiva, enfrentando criaturas e decifrando enigmas matemáticos até derrotar o chefão final, **Malakor**.
 
 ---
 
 ## 🎯 Estrutura das Fases e Conteúdos
 
-O jogo é dividido em 5 salas temáticas, cobrindo os principais tópicos da Análise Combinatória com aumento gradual de complexidade interpretativa e restrições:
+O jogo é dividido em 5 fases temáticas com cenários animados próprios, cobrindo os principais tópicos da Análise Combinatória:
 
-| Fase | Câmara | Nível | Acertos Exigidos | Questões no Banco | Conteúdos Abordados |
-| :--- | :--- | :--- | :---: | :---: | :--- |
-| **1** | Câmara do Portão Rúnico | Fácil | 2 | 14 | Princípio Fundamental da Contagem (PFC) |
-| **2** | Biblioteca dos Anagramas | Básico | 3 | 14 | Permutação Simples e com Repetição |
-| **3** | Galeria dos Espelhos | Intermediário | 5 | 13 | Arranjo Simples |
-| **4** | Santuário das Runas | Avançado | 7 | 13 | Combinação Simples |
-| **5** | Trono do Arquimago Malakor | Difícil | 10 | 13 | Problemas com Restrições e Integração de Conceitos |
-| **Total** | — | — | **27** | **67** | — |
+| Fase | Cenário | Conteúdo Matemático | Acertos Exigidos | Questões na Rodada | Tempo por Questão | Banco Total |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: |
+| **1** | Floresta Encantada | Princípio Fundamental da Contagem | 2 | 4 | 60s | 14 |
+| **2** | Biblioteca Antiga | Permutação Simples e com Repetição | 3 | 5 | 55s | 14 |
+| **3** | Montanhas Cristalinas | Arranjo Simples | 5 | 8 | 50s | 13 |
+| **4** | Ruínas Mágicas | Combinação Simples | 7 | 10 | 45s | 13 |
+| **5** | Castelo de Malakor | Desafios Integrados e Restrições | 10 | 12 | 40s | 13 |
+| **Total** | — | — | **27** | **39** | — | **67** |
 
 ---
 
-## ⚙️ Mecânicas e Regras do Jogo
+## ⚙️ Mecânicas e Controles
 
-* **Sorteio Aleatório sem Repetição:** A cada partida, as questões de cada fase são embaralhadas, garantindo que nenhum desafio se repita enquanto houver questões inéditas no banco daquela sala.
-* **Sistema de Combate e Vida (HP):** Cada erro aciona armadilhas ou ataques inimigos, reduzindo os pontos de vida do jogador. Ao errar, uma nova questão do mesmo nível é apresentada **sem perda dos acertos já conquistados na fase**.
-* **Batalha Final contra o Chefão:** Na Fase 5, o jogador enfrenta o Arquimago Malakor protegido por 4 escudos arcanos. Cada resposta correta quebra um escudo, culminando no golpe final na 12ª questão acertada.
-* **Ciclo Completo de Partida:** Conta com telas de início, transições entre câmaras, indicadores visuais de progresso, efeitos sonoros, trilha de fundo, condições de vitória/derrota (por esgotamento de vidas ou tempo) e opção de reiniciar uma nova partida.
+* **Sorteio Aleatório sem Repetição:** A cada fase, as questões são sorteadas aleatoriamente do banco sem repetição durante a rodada.
+* **Sistema de Tempo e Vida (HP):** O jogador possui **3 pontos de vida**. Enquanto pensa na resposta, o inimigo avança; se o tempo esgotar, o inimigo ataca e reduz 1 ponto de vida.
+* **Feedback com Resolução:** Após cada resposta (correta, incorreta ou tempo esgotado), o jogo exibe a resolução matemática passo a passo da questão.
+* **Batalha Final:** Na Fase 5, o jogador enfrenta o chefão **Malakor** no Castelo.
+* **Atalhos de Teclado e Mouse:**
+  * **Clique com o mouse:** Seleciona alternativas e navega pelos botões.
+  * **`ENTER`:** Avança após o feedback ou telas de conclusão.
+  * **`ESC`:** Pausa ou retoma a partida.
+  * **`R`:** Reinicia a fase atual (nas telas de pausa ou fim de jogo).
+  * **`M`:** Retorna ao menu principal (nas telas de pausa ou fim de jogo).
 
 ---
 
 ## 🛠️ Tecnologias Utilizadas
 
 * **Python 3**
-* **Pygame-CE** (interface gráfica, renderização de fontes, eventos e sistema de áudio)
+* **Pygame / Pygame-CE** (renderização gráfica, cenários procedurais animados, fontes e sistema de áudio)
 * **JSON** (estruturação do banco de questões, gabaritos e resoluções)
 
 ---
@@ -41,27 +47,29 @@ O jogo é dividido em 5 salas temáticas, cobrindo os principais tópicos da An�
 ```text
 arithmos-escape-room/
 ├── assets/
-│   ├── audio/                   # Trilha sonora (math_game_music.wav) e efeitos (correct.wav)
+│   ├── audio/                   # Trilha sonora (math_game_music.wav) e efeitos (click, correct, hit, victory, wrong)
 │   ├── fonts/                   # Tipografias Cinzel e Cinzel Decorative (.ttf)
-│   └── images/                  # Sprites do jogador (player.png) e do inimigo (enemy.png)
+│   └── images/                  # Sprites do jogador (player.png), inimigo (enemy.png) e chefão (malakor.png)
 ├── data/
 │   └── questions.json           # Banco completo com 67 questões verificadas e resolvidas
+├── docs/
+│   └── Banco de Questoes.md     # Documento formatado com enunciados, gabaritos e resoluções
 ├── src/
 │   ├── core/
 │   │   ├── __init__.py
-│   │   └── settings.py          # Configurações globais (resolução, cores, FPS e constantes)
+│   │   └── settings.py          # Configurações globais (resolução, paleta de cores, FPS e regras das fases)
 │   ├── screens/
 │   │   ├── __init__.py
-│   │   └── game.py              # Telas do jogo (início, gameplay, transição, vitória e derrota)
+│   │   └── game.py              # Cenários animados, HUD, combate, feedback e telas do jogo
 │   ├── systems/
 │   │   ├── __init__.py
-│   │   ├── audio_manager.py     # Gerenciamento de trilha sonora e efeitos sonoros
-│   │   ├── combat_manager.py    # Lógica de combate, vidas (HP) e escudos do chefão
-│   │   └── question_manager.py  # Sorteio sem repetição, validação e avanço de fases
+│   │   ├── audio_manager.py     # Gerenciamento de música de fundo e efeitos sonoros
+│   │   ├── combat_manager.py    # Lógica de aproximação do inimigo, tempo e vida (HP)
+│   │   └── question_manager.py  # Validação do JSON, sorteio sem repetição e verificação de respostas
 │   ├── utils/
 │   │   ├── __init__.py
-│   │   ├── animations.py        # Utilitários de animações e transições visuais
-│   │   └── assets.py            # Utilitários de carregamento de recursos gráficos
+│   │   ├── animations.py
+│   │   └── assets.py
 │   └── __init__.py
 ├── main.py                      # Ponto de entrada e loop principal do jogo
 ├── requirements.txt             # Dependências do projeto
@@ -70,41 +78,37 @@ arithmos-escape-room/
 
 ---
 
-## 🚀 Como Executar Localmente
+## 🚀 Como Executar no VS Code
 
-### 1. Pré-requisitos
-Certifique-se de ter o **Python 3.10 ou superior** instalado em sua máquina.
-
-### 2. Clonar o repositório
-```bash
-git clone [https://github.com/EnzoMM08/arithmos-escape-room.git](https://github.com/EnzoMM08/arithmos-escape-room.git)
-cd arithmos-escape-room
-```
-
-### 3. Criar e ativar o ambiente virtual
-* **Windows (PowerShell ou CMD):**
-  ```bash
-  python -m venv venv
-  venv\Scripts\activate
-  ```
-* **Linux / macOS:**
-  ```bash
-  python3 -m venv venv
-  source venv/bin/activate
-  ```
-
-### 4. Instalar as dependências e iniciar o jogo
-```bash
-pip install -r requirements.txt
-python main.py
-```
+1. **Abra a pasta do projeto** (`arithmos-escape-room`) no **VS Code**.
+2. **Abra o terminal integrado** do VS Code (`Ctrl + '` ou menu **Terminal > New Terminal**).
+3. **Crie e ative o ambiente virtual (`venv`):**
+   * **Linux / macOS:**
+     ```bash
+     python3 -m venv .venv
+     source .venv/bin/activate
+     ```
+   * **Windows (PowerShell ou CMD):**
+     ```bash
+     python -m venv venv
+     venv\Scripts\activate
+     ```
+4. **Instale o Pygame e as dependências do `requirements.txt`:**
+   ```bash
+   pip install pygame-ce
+   pip install -r requirements.txt
+   ```
+5. **Inicie o jogo:**
+   ```bash
+   python main.py
+   ```
 
 ---
 
 ## 📚 Banco de Questões
 
-Todas as **67 questões** estão armazenadas em `data/questions.json` (codificação UTF-8). Cada registro contém:
+Todas as **67 questões** estão armazenadas em `data/questions.json` (codificação UTF-8) e documentadas em `docs/Banco de Questoes.md`. Cada registro contém:
 * `id` e `topico` matemático correspondente;
-* `narrativa` contextualizada à sala da masmorra;
+* `narrativa` contextualizada à aventura;
 * `enunciado` e 4 `alternativas`;
-* `correta` (índice da resposta certa) e `resolucao` matemática detalhada passo a passo.
+* `correta` (índice de `0` a `3` da resposta certa) e `resolucao` matemática passo a passo.
